@@ -1,0 +1,113 @@
+.app {
+  width: 100%;
+  max-width: 540px;
+  margin-top: 50px;
+  padding: 0 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: white;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 15px;
+  margin: 0;
+}
+
+.todo-input-form {
+  display: flex;
+  align-items: center;
+  background-color: var(--container-bg);
+  border-radius: 5px;
+  padding: 0 24px;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.todo-input-form .add-btn-placeholder,
+.todo-list li .circle {
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  margin-right: 24px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.todo-input-form input {
+  flex-grow: 1;
+  background: none;
+  border: none;
+  color: var(--text-color);
+  font-family: inherit;
+  font-size: inherit;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.todo-input-form input::placeholder {
+  color: #777a92;
+}
+
+.todo-input-form input:focus {
+  outline: none;
+}
+
+.todo-input-form .add-btn {
+  display: none; /* The plus button is not visible in the screenshot's input, functionality is on form submit */
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: var(--container-bg);
+  border-radius: 5px;
+  box-shadow: 0 35px 50px -15px rgba(0, 0, 0, 0.5);
+  overflow: hidden; /* To ensure border-radius is respected by children */
+}
+
+.todo-list li {
+  display: flex;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: all 0.2s ease-out;
+}
+
+.todo-list li .circle {
+  transition: border-color 0.2s ease-out;
+}
+
+.todo-list li:hover .circle {
+  border: 1px solid transparent; /* Hide border to show gradient underneath */
+  background: var(--gradient) border-box; /* Show gradient on hover */
+}
+
+
+.todo-list li.completed span {
+  text-decoration: line-through;
+  color: var(--text-completed);
+}
+
+.todo-list li.completed .circle {
+  background: var(--gradient);
+  border: none;
+}
+
+.todo-list li.completed .circle::after {
+  content: '✔';
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+}

@@ -1,0 +1,31 @@
+/* Global Styles */
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&display=swap');
+
+:root {
+  --background-color: #161722;
+  --container-bg: #25273c;
+  --text-color: #cacde8;
+  --text-completed: #4d5066;
+  --border-color: #393a4c;
+  --primary-blue: #3a7bfd;
+  --gradient: linear-gradient(135deg, #55ddff 0%, #c058f3 100%);
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 18px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  background-image: url('https://raw.githubusercontent.com/jalbacar/data/main/bg-desktop-dark.jpg');
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+* {
+  box-sizing: border-box;
+}
